@@ -189,6 +189,8 @@ when `WHISPERBLOCKS_EVENTS=1`; console runs are unchanged. `WhisperBlocks.exe` c
 ```text
 WhisperBlocks/
 ├── .gitignore
+├── AGENTS.md                     ← context and rules for AI coding agents (start here)
+├── CLAUDE.md, GEMINI.md          ← pointers to AGENTS.md for specific agents
 ├── install.bat
 ├── run.bat
 ├── run-gui.bat                   ← starts the desktop window (console fallback for the exe)
@@ -216,6 +218,8 @@ WhisperBlocks/
 └── docs/
     ├── README.md
     ├── SETUP-NOTES.txt
+    ├── DECISIONS.md              ← why things are built this way
+    ├── HANDOFF-PROMPT.md         ← prompt for onboarding a new AI agent
     └── LICENSE
 ```
 
